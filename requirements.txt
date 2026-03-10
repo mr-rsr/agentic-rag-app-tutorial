@@ -4,7 +4,9 @@ langchain
 langchain-aws
 langchain-text-splitters
 langchain-community
+langchain[google-genai]
 bs4
 ddgs
 faiss-cpu
 python-dotenv
+pypdf
